@@ -6,6 +6,10 @@
 
 Yang Yang, De-Chuan Zhan, Yin Fan, Yuan Jiang, and Zhi-Hua Zhou. Deep Learning for Fixed Model Reuse. Proceedings of the 31st AAAI Conference on Artificial Intelligence (AAAI-2017), San Francisco, CA. 2017.
 
+### Declaration
+
+[损失函数勘误（PDF）](./Declaration.pdf)
+
 ### 前言：
 
 该代码实现了基于FMR模型的多模态学习方法。原文的FMR模型可以基于文本模态提供固定特征，将图像模态设为迁移目标模型，也可以基于图片模态提供固定特征，将文本模态设为迁移目标模型。本代码的设定为后者，即图像模态提供固定特征，文本模态为迁移目标模型的设计。
